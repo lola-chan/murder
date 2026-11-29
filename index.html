@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The British Herald</title>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f4ddb8;
+    --paper-dark: #e3cfae;
+    --ink: #241c11;
+    --ink-soft: #4a3d2c;
+    --rule: #3a2f1f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #1d1812;
+    font-family: 'IM Fell English', serif;
+    color: var(--ink);
+    padding: 40px 16px;
+  }
+
+  .page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: radial-gradient(ellipse at center, #fbf0e6 0%, var(--paper) 55%, var(--paper-dark) 100%);
+    padding: 40px 44px 60px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.6), inset 0 0 120px rgba(120,90,40,.15);
+    transform: rotate(-0.3deg);
+  }
+
+  /* ---------- Шапка ---------- */
+  .masthead {
+    text-align: center;
+    border-bottom: 4px double var(--rule);
+    padding-bottom: 14px;
+    margin-bottom: 6px;
+  }
+  .masthead h1 {
+    font-family: 'UnifrakturMaguntia', cursive;
+    font-size: clamp(38px, 7vw, 64px);
+    letter-spacing: 2px;
+    color: var(--ink);
+  }
+  .masthead .subtitle {
+    font-style: italic;
+    font-size: 15px;
+    color: var(--ink-soft);
+    margin-top: 6px;
+  }
+  .date-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--rule);
+    padding: 8px 0;
+    margin-bottom: 22px;
+  }
+
+  /* ---------- Две колонки ---------- */
+  .newspaper-body {
+    column-count: 2;
+    column-gap: 34px;
+    column-rule: 1px solid var(--rule);
+    text-align: justify;
+    hyphens: auto;
+  }
+  @media (max-width: 700px) {
+    .newspaper-body { column-count: 1; }
+    .page-container { padding: 24px 20px 40px; }
+  }
+
+  article { break-inside: avoid-column; margin-bottom: 26px; }
+
+  .story-heading {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 24px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-top: 3px solid var(--rule);
+    border-bottom: 3px solid var(--rule);
+    padding: 8px 0;
+    margin-bottom: 12px;
+  }
+  .story-heading.ghastly {
+    font-size: 26px;
+    color: #811f1f;
+  }
+  .story-text { font-size: 15.5px; line-height: 1.55; }
+  .story-text + .story-text { margin-top: 10px; }
+  .story-text::first-letter {
+    font-family: 'UnifrakturMaguntia', cursive;
+    font-size: 3.4em;
+    float: left;
+    line-height: 0.8;
+    padding-right: 8px;
+  }
+
+  .column-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- Врезка ---------- */
+  .quote-box {
+    border: 3px double var(--rule);
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-style: italic;
+    text-align: center;
+    font-size: 15px;
+  }
+
+  /* ---------- Объявление ---------- */
+  .notice-box {
+    border: 3px solid var(--rule);
+    padding: 14px;
+    margin: 14px 0;
+    text-align: center;
+    font-size: 14px;
+    background: rgba(255,250,240,.35);
+  }
+  .notice-box .notice-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .ornament {
+    text-align: center;
+    font-size: 18px;
+    margin: 18px 0;
+    color: var(--ink-soft);
+  }
+
+  footer {
+    margin-top: 30px;
+    border-top: 4px double var(--rule);
+    padding-top: 12px;
+    text-align: center;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--ink-soft);
+  }
+</style>
+</head>
+<body>
+<div class="page-container">
+
+  <header class="masthead">
+    <h1>The Old English Gazette</h1>
+    <div class="subtitle">Truth, Duty, &amp; the Public Interest — Established 1842</div>
+  </header>
+
+  <div class="date-line">
+    <span>Saturday, March 17, 1923</span>
+    <span>Price Threepence</span>
+    <span>No. 1,204</span>
+  </div>
+
+  <div class="newspaper-body">
+
+    <article>
+      <div class="column-title">Home &amp; Society</div>
+      <h2 class="story-heading">Frost Fair Returns to the Thames</h2>
+      <p class="story-text">For the first time in an age, the river lies fast and firm beneath the great bridge, and the townsfolk have found their way onto the ice with sledges, braziers and fiddles. The cry of "hot chestnuts, a ha'penny!" may be heard from Blackfriars to the Tower, and not a soul seems minded to scold the weather for its troubles.</p>
+      <p class="story-text">The Aldermen, it is said, wagered half a crown apiece on which skater might first cross from bank to bank without mishap. The honour fell to a young clerk of Doctors' Commons, who lost both hat and dignity in equal measure, to the vast delight of the crowd.</p>
+      <div class="ornament">❦</div>
+    </article>
+
+    <article>
+      <div class="column-title">Investigations</div>
+      <h2 class="story-heading ghastly">Murder at Fleet-Street.The tea party turned into a murder!</h2>
+      <p class="story-text">This morning, the body of a 47‑year‑old widow, the owner of the building, was found at 9 Fleet Street. The woman had been poisoned during the tea in her own home. Mrs. Stapleton was known for her profitable investments and vast fortune. Who would want to kill the poor lady?</p>
+      <p class="story-text">The well-known private detective Lady Vesper Jones and her less-known colleague, the chemist Tallia Ashworth, have taken on the case. Will they be able to solve such a complex case?.</p>
+      <div class="quote-box">"We will identify the cold‑blooded killer and use modern technology and a bit of logic to do so." — Detective Jones to this correspondent.</div>
+      <p class="story-text">The suspects in this case are the Chambers couple and Sir Morgan, the victim’s business partners.</p>
+
+      <div class="ornament">✠</div>
+    </article>
+
+    <article>
+      <div class="column-title">Notices</div>
+      </div>
+      <div class="notice-box">
+        <div class="notice-title">Marriages</div>
+        On the 26th inst., at St. Botolph's, by the Rev. T. Culpepper, Mr. James Whitby of Cheapside, to Miss Agnes Marsh, only daughter of the late Dr. Marsh of Guy's.
+      </div>
+    </article>
+
+  </div>
+
+  <footer>
+    Printed and published by H. Pemberton &amp; Sons, All correspondence to the Editor by the post of Thursday.
+  </footer>
+
+</div>
+</body>
+</html>
